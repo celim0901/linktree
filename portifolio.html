@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio de Drone</title>
+    <style>
+        /* Configurações Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a; /* Azul escuro cinematográfico */
+            color: #f8fafc;
+        }
+
+        /* Cabeçalho */
+        header {
+            text-align: center;
+            padding: 60px 20px 40px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            color: #38bdf8; /* Azul claro estilo céu */
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Grid de Fotos */
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+            background-color: #1e293b;
+            aspect-ratio: 16 / 10; /* Proporção ideal para fotos de drone */
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        /* Efeito de passar o mouse (Hover) */
+        .gallery-item:hover img {
+            transform: scale(1.05); /* Zoom suave */
+        }
+
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(15, 23, 42, 0.95));
+            padding: 20px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .gallery-item:hover .image-overlay {
+            opacity: 1;
+        }
+
+        .image-overlay h3 {
+            font-size: 1.2rem;
+            color: #38bdf8;
+            margin-bottom: 5px;
+        }
+
+        .image-overlay p {
+            font-size: 0.9rem;
+            color: #cbd5e1;
+        }
+
+        /* Rodapé / Contato */
+        footer {
+            text-align: center;
+            padding: 60px 20px;
+            margin-top: 40px;
+            border-top: 1px solid #1e293b;
+        }
+
+        footer p {
+            color: #94a3b8;
+            margin-bottom: 15px;
+        }
+
+        .btn-contact {
+            display: inline-block;
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .btn-contact:hover {
+            background-color: #0ea5e9;
+        }
+
+        /* Responsividade para telas bem pequenas */
+        @media (max-width: 400px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MARCELO SENA | DRONE PORTFOLIO</h1>
+        <p>Capturando o mundo de uma perspectiva totalmente nova. Explore abaixo algumas das minhas melhores fotografias e filmagens aéreas.</p>
+    </header>
+
+    <main class="gallery-container">
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="palacio.jpeg" alt="Foto aérea de drone">
+                <div class="image-overlay">
+                    <h3>Palácio Araguaia</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="cidade.jpeg" alt="Foto aérea de drone">
+                <div class="image-overlay">
+                    <h3>Vista Pro Lago</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="praca.jpeg" alt="Foto aérea de drone">
+                <div class="image-overlay">
+                    <h3>Praça dos girassois</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="Serra.jpeg" alt="Foto aérea de drone">
+                <div class="image-overlay">
+                    <h3>Vista pra Serra</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="ponte.jpeg" alt="Foto aérea de drone">
+                <div class="image-overlay">
+                    <h3>Ponte Siqueira Campus</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="Av.jpeg" alt="Foto aérea de drone">
+                <div class="image-overlay">
+                    <h3>Av. Siqueira Campus</h3>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- SEÇÃO DE VÍDEOS VIA GOOGLE DRIVE -->
+    <section class="video-section">
+        <h2>REELS / TAKE AÉREOS</h2>
+        <div class="video-grid">
+
+            <!-- QUADRADINHO DO VÍDEO 1 -->
+            <div class="video-card">
+                <div class="video-container">
+                    <!-- Cole o código iframe do seu Vídeo 1 abaixo, alterando apenas o link se preferir -->
+                    <iframe src="https://drive.google.com/file/d/1lUTwwCcQ-MXJ-cjx4bgWP6O4wUawq5Wy/preview" allow="autoplay" allowfullscreen></iframe>
+                </div>
+                <h3>Take 01 - Predio na Orla</h3>
+            </div>
+
+            <!-- QUADRADINHO DO VÍDEO 2 -->
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://drive.google.com/file/d/1lIhRRISQ3YUKEZlUbv7u5Z6DLaYoGbrw/preview" allow="autoplay" allowfullscreen></iframe>
+                </div>
+                <h3>Take 02 - Praça dos Girassois e palácio</h3>
+            </div>
+
+            <!-- QUADRADINHO DO VÍDEO 3 -->
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://drive.google.com/file/d/17mU_fEsapr0X3TlOaEwjl5ZbQntN1rQY/preview" allow="autoplay" allowfullscreen></iframe>
+                </div>
+                <h3>Take 03 - timelapse ponte</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CSS atualizado para deixar o player do Drive bonito e responsivo -->
+    <style>
+        .video-section {
+            max-width: 1200px;
+            margin: 60px auto 20px auto;
+            padding: 0 20px;
+        }
+
+        .video-section h2 {
+            text-align: center;
+            color: #38bdf8;
+            margin-bottom: 30px;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+            gap: 20px;
+        }
+
+        .video-card {
+            text-align: center;
+        }
+
+        /* Container mágico para manter a proporção do vídeo e não quebrar no celular */
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* Proporção 16:9 */
+            height: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            background-color: #1e293b;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .video-card h3 {
+            margin-top: 12px;
+            font-size: 1rem;
+            color: #cbd5e1;
+            font-weight: 500;
+        }
+    </style>
+
+    <footer>
+        <p>Gostou do meu trabalho? Vamos voar juntos!</p>
+        <a href="mailto:marlullsng@gmail.com" class="btn-contact">Entre em Contato</a>
+    </footer>
+
+</body>
+</html>

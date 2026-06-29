@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drone Sena | Links Oficiais</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at center, #121212 0%, #070707 100%);
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 24px;
+            overflow-x: hidden;
+        }
+
+        /* Linhas sutis e elegantes no fundo lembrando guias de câmera cinematográfica */
+        body::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(rgba(212, 175, 55, 0.015) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(212, 175, 55, 0.015) 1px, transparent 1px);
+            background-size: 60px 60px;
+            top: 0;
+            left: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+            z-index: 1;
+        }
+
+        /* Bloco do Header com foco total na Logo */
+        .profile {
+            margin-bottom: 40px;
+        }
+
+        .logo-wrapper {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        /* Efeito de anel dourado sutil pulsando atrás da logo, combinando com o círculo da arte */
+        .logo-wrapper::after {
+            content: '';
+            position: absolute;
+            top: -8px;
+            left: -8px;
+            right: -8px;
+            bottom: -8px;
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            border-radius: 50%;
+            animation: pulseRadar 4s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+            pointer-events: none;
+        }
+
+        .profile img {
+            width: 140px; /* Aumentado para dar o destaque massivo solicitado */
+            height: 140px;
+            border-radius: 50%;
+            border: 2px solid rgba(212, 175, 55, 0.75); /* Borda fina simulando o anel dourado da logo */
+            object-fit: cover;
+            background: #000000;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7), 0 0 20px rgba(212, 175, 55, 0.1);
+        }
+
+        .profile h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            margin-bottom: 8px;
+            color: #ffffff;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .profile p {
+            font-size: 0.85rem;
+            color: #c5c5c5;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.8;
+        }
+
+        /* Lista de Links */
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .link-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 26px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.05rem;
+            letter-spacing: 0.5px;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .link-card i:first-child {
+            font-size: 1.4rem;
+            color: #ffffff;
+        }
+
+        .link-card span {
+            flex-grow: 1;
+            text-align: left;
+            margin-left: 18px;
+        }
+
+        .link-card .arrow-icon {
+            font-size: 1rem;
+            opacity: 0.3;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        /* Hover padrão (Portfólio) */
+        .link-card:hover {
+            background: rgba(255, 255, 255, 0.07);
+            border-color: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+        }
+
+        .link-card:hover .arrow-icon {
+            opacity: 1;
+            transform: translateX(4px);
+        }
+
+        /* Destaque Máximo Dourado para o Orçamento/WhatsApp */
+        .featured {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.12) 0%, rgba(148, 116, 26, 0.05) 100%);
+            border: 1px solid #d4af37;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.05);
+        }
+
+        .featured i:first-child {
+            color: #d4af37; /* Ícone do WhatsApp em Dourado combinando com a marca */
+        }
+
+        .featured::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -50%;
+            width: 30%; height: 100%;
+            background: linear-gradient(to right, transparent, rgba(212, 175, 55, 0.15), transparent);
+            transform: skewX(-25deg);
+            animation: shine 4s ease-in-out infinite;
+        }
+
+        .featured:hover {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(148, 116, 26, 0.1) 100%);
+            border-color: #f3cf5b;
+            box-shadow: 0 12px 28px rgba(212, 175, 55, 0.15);
+            transform: translateY(-3px);
+        }
+
+        .featured:hover .arrow-icon {
+            color: #d4af37;
+        }
+
+        /* Redes Sociais no rodapé */
+        .social-media {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+        }
+
+        .social-icon {
+            color: #858585;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-icon:hover {
+            color: #d4af37;
+            transform: scale(1.15);
+        }
+
+        /* Animações de Radar e Brilho Metálico */
+        @keyframes pulseRadar {
+            0% { transform: scale(0.98); opacity: 0.3; }
+            50% { transform: scale(1.05); opacity: 0.8; }
+            100% { transform: scale(0.98); opacity: 0.3; }
+        }
+
+        @keyframes shine {
+            0% { left: -50%; }
+            30% { left: 150%; }
+            100% { left: 150%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header class="profile">
+            <div class="logo-wrapper">
+                <img src="logo.jpeg" alt="Logo Drone Sena">
+            </div>
+            <h1>DRONE SENA</h1>
+            <p>Especialista Audiovisual</p>
+        </header>
+
+        <main class="links-wrapper">
+            
+            <a href="https://wa.me/63981038393" target="_blank" class="link-card featured">
+                <i class="ph ph-whatsapp-logo"></i>
+                <span>Solicitar Orçamento</span>
+                <i class="ph ph-caret-right arrow-icon"></i>
+            </a>
+
+            <a href="portifolio.html" target="_blank" class="link-card">
+                <i class="ph ph-film-strip"></i>
+                <span>Ver Nosso Portfólio</span>
+                <i class="ph ph-caret-right arrow-icon"></i>
+            </a>
+
+        </main>
+
+        <footer class="social-media">
+            <a href="#" target="_blank" class="social-icon"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" target="_blank" class="social-icon"><i class="ph ph-youtube-logo"></i></a>
+        </footer>
+
+    </div>
+
+</body>
+</html>
